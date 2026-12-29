@@ -1,5 +1,7 @@
 # NEONVOID
 
+[Open the Full Listening Edition](https://neonvoid-records.vercel.app/)
+
 A local-first record collection and electronic music discovery prototype by Vikas Singh. The collection experience grew out of original Figma and Figma Make work with AI-assisted refinement and development.
 
 Browse eight electronic releases as sleeves or an archive. Follow a record from search to its detail page, move it from Wantlist to Owned Crate, or save an upcoming event. Checkout is a simulation with session-only receipts. No accounts, payments, bookings or fulfilment.
@@ -32,4 +34,4 @@ node tests/public.mjs --listening
 pnpm run preview:local --host 127.0.0.1
 ~~~
 
-The listening build checks recording hashes before emitting files into dist-listening. Neither output directory belongs in version control. No demo is live. See [credits](CREDITS.md) and [maintenance](MAINTENANCE.md). Local testing does not grant redistribution rights.
+The listening build checks recording hashes before emitting files into dist-listening. Neither output directory belongs in version control. The live demo is deployed separately from this audio-free repository. See [credits](CREDITS.md) and [maintenance](MAINTENANCE.md). Local testing does not grant redistribution rights.
