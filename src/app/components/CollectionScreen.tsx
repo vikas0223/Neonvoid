@@ -8,7 +8,6 @@ interface CollectionScreenProps {
   records: UiVinylRecord[];
   wantlistIds: string[];
   ownedIds: string[];
-  onOpenRecord: (recordId: string) => void;
   onMarkOwned: (recordId: string) => void;
   onRemoveWantlist: (recordId: string) => void;
   onRemoveOwned: (recordId: string) => void;
@@ -19,7 +18,6 @@ export function CollectionScreen({
   records,
   wantlistIds,
   ownedIds,
-  onOpenRecord,
   onMarkOwned,
   onRemoveWantlist,
   onRemoveOwned,

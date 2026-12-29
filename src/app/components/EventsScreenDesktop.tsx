@@ -172,7 +172,6 @@ export function EventsScreenDesktop({
               isSaved={savedEventIds.includes(event.id)}
               reducedMotion={reducedMotion}
               onToggleSave={onToggleSaveEvent}
-              onOpenDetail={(id) => onSelectEvent(id)}
             />
           ))}
         </div>

@@ -1,7 +1,7 @@
 import {useDialog} from '../navigation'
 import {cartSummary} from '../data/store'
 import {money} from '../data/catalogue'
-import { useEffect, useRef } from 'react';
+import { useRef } from 'react';
 import { X, ShoppingBag, Minus, Plus, Trash2, ArrowRight } from 'lucide-react';
 import { UiCartItem, UiVinylRecord } from '../types/ui';
 import { PlaceholderSleeve } from './OpenSleeve';

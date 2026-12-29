@@ -206,7 +206,6 @@ function Application() {
   useEffect(() => {
     if (playing) setMiniPlayerOpen(true)
   }, [playing])
-  const handleOpenRecord = (id: string) => navigate("/records/" + id)
   const handleToggleWantlist = (id: string) => send({ kind: "wantlist", id })
   const handleMarkOwned = (id: string) => send({ kind: "owned", id })
   const handleRemoveOwned = (id: string) => send({ kind: "removeOwned", id })
@@ -292,7 +291,6 @@ function Application() {
                   ownedIds={ownedIds}
                   activePlayingRecordId={playing}
                   reducedMotion={reducedMotion}
-                  onRecordClick={handleOpenRecord}
                   onToggleWantlist={handleToggleWantlist}
                   onAddToCart={handleAddToCart}
                   onNavigateEvents={() => setCurrentScreen("events")}
@@ -346,7 +344,6 @@ function Application() {
                   records={library}
                   wantlistIds={wantlistIds}
                   ownedIds={ownedIds}
-                  onOpenRecord={handleOpenRecord}
                   onMarkOwned={handleMarkOwned}
                   onRemoveWantlist={handleToggleWantlist}
                   onRemoveOwned={handleRemoveOwned}

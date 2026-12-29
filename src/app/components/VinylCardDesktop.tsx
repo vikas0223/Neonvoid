@@ -14,7 +14,6 @@ interface VinylCardDesktopProps {
   isOwned?: boolean;
   isPlaying?: boolean;
   reducedMotion?: boolean;
-  onOpenRecord: (recordId: string) => void;
   onToggleWantlist?: (recordId: string) => void;
   onPlayTrack?: (recordId: string) => void;
   onAddToCart?: (recordId: string, source?: HTMLElement) => void;
@@ -33,7 +32,6 @@ export function VinylCardDesktop({
   isOwned = false,
   isPlaying = false,
   reducedMotion = false,
-  onOpenRecord,
   onToggleWantlist,
   onPlayTrack,
   onAddToCart,

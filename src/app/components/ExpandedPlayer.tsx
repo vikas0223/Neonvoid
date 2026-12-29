@@ -2,7 +2,7 @@ import { Credits } from './Credits'
 import {Seek} from './Seek'
 import {labels,demoAvailable,startDemo,setVolume} from '../data/audio'
 import {useDialog} from '../navigation'
-import { useEffect, useRef } from 'react';
+import { useRef } from 'react';
 import { X, Minimize2, Play, Pause, SkipBack, SkipForward, Volume2, VolumeX, Disc3 } from 'lucide-react';
 import { UiPlaybackSnapshot } from '../types/ui';
 import { PlaceholderSleeve } from './OpenSleeve';

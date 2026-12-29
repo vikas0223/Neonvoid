@@ -36,7 +36,7 @@ const SLIDES = [
 ] as const;
 
 /**
- * Restored & modernized Figma Make 5-part onboarding sequence:
+ * Onboarding sequence:
  * 0. Animated NEONVOID logo reveal (3000ms, rotating vinyl icon, gradient wordmark, animated underline)
  * 1. NEONVOID introduction (3500ms)
  * 2. Curated Records (3500ms)
@@ -45,7 +45,7 @@ const SLIDES = [
  *
  * Uses MotionValues + springs (zero per-frame React state on mousemove),
  * viewport-relative 3D vinyl record sizing, lightweight blurs, hidden-tab suspension,
- * and full system + app reduced-motion compliance.
+ * and system and app reduced-motion preferences.
  */
 export function Onboarding({ reducedMotion = false, onComplete }: OnboardingProps) {
   const [step, setStep] = useState(reducedMotion ? 1 : 0);
@@ -416,7 +416,7 @@ export function Onboarding({ reducedMotion = false, onComplete }: OnboardingProp
         </AnimatePresence>
       </div>
 
-      {/* Bottom Progress Dots (left) & Skip Intro (right), matching Figma Make */}
+      {/* Bottom Progress Dots (left) & Skip Intro (right) */}
       {!showLogo ? (
         <motion.div
           initial={suspendMotion ? false : { opacity: 0, y: 12 }}

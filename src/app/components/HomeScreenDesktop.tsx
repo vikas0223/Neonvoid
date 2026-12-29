@@ -22,7 +22,6 @@ interface HomeScreenDesktopProps {
   ownedIds: string[];
   activePlayingRecordId: string | null;
   reducedMotion?: boolean;
-  onRecordClick: (recordId: string) => void;
   onToggleWantlist: (recordId: string) => void;
   onAddToCart: (recordId: string, source?: HTMLElement) => void;
   onNavigateEvents: () => void;
@@ -35,7 +34,6 @@ export function HomeScreenDesktop({
   ownedIds,
   activePlayingRecordId,
   reducedMotion = false,
-  onRecordClick,
   onToggleWantlist,
   onAddToCart,
   onNavigateEvents,
@@ -468,7 +466,7 @@ export function HomeScreenDesktop({
                 isOwned={ownedIds.includes(record.id)}
                 isPlaying={activePlayingRecordId === record.id}
                 reducedMotion={reducedMotion}
-                onPlayTrack={toggleRelease} onOpenRecord={onRecordClick}
+                onPlayTrack={toggleRelease}
                 onToggleWantlist={onToggleWantlist}
                 onAddToCart={onAddToCart}
               />
@@ -485,7 +483,7 @@ export function HomeScreenDesktop({
                 isOwned={ownedIds.includes(record.id)}
                 isPlaying={activePlayingRecordId === record.id}
                 reducedMotion={reducedMotion}
-                onPlayTrack={toggleRelease} onOpenRecord={onRecordClick}
+                onPlayTrack={toggleRelease}
                 onToggleWantlist={onToggleWantlist}
                 onAddToCart={onAddToCart}
               />

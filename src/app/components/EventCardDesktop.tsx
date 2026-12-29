@@ -9,7 +9,6 @@ interface EventCardDesktopProps {
   isSaved?: boolean;
   reducedMotion?: boolean;
   onToggleSave?: (eventId: string) => void;
-  onOpenDetail?: (eventId: string) => void;
 }
 
 /**
@@ -22,7 +21,6 @@ export function EventCardDesktop({
   isSaved = false,
   reducedMotion = false,
   onToggleSave,
-  onOpenDetail,
 }: EventCardDesktopProps) {
   const [isHovered, setIsHovered] = useState(false);
 
