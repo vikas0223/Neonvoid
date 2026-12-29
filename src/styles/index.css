@@ -1,0 +1,7 @@
+@import 'tailwindcss' source(none);
+@source '../{*,app/*,app/data/*,app/types/*,app/components/*}.{js,ts,jsx,tsx}';
+@source '../../index.html';
+@source '../app/components/ui/{badge,button,card,utils}.{ts,tsx}';
+@import 'tw-animate-css';
+@import './default_theme.css';
+@import './globals.css';

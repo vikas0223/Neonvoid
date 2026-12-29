@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dist-listening/
+.env*
+*.log
+*.mp3
+*.ogg
+*.wav
+.vercel/
